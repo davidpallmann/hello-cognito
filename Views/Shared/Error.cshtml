@@ -1,6 +1,13 @@
-﻿@model ErrorViewModel
+@using System.Diagnostics
+@using Microsoft.AspNetCore.Mvc.ViewFeatures
+@using Microsoft.AspNetCore.Mvc
+@using YourProjectName.Models
+@using YourProjectName.Models.ViewModels
+
+@model ErrorViewModel
 @{
     ViewData["Title"] = "Error";
+    Layout = "_Layout";
 }
 
 <h1 class="text-danger">Error.</h1>
@@ -9,7 +16,7 @@
 @if (Model?.ShowRequestId ?? false)
 {
     <p>
-        <strong>Request ID:</strong> <code>@Model?.RequestId</code>
+        <strong>Request ID:</strong> <code>@Model.RequestId</code>
     </p>
 }
 
