@@ -1,10 +1,12 @@
-﻿@page
-@model LoginWithRecoveryCodeModel
+@page
+@using Microsoft.AspNetCore.Identity
+@model Microsoft.AspNetCore.Identity.UI.V4.Pages.Account.Internal.LoginWithRecoveryCodeModel
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
 @{
-    ViewData["Title"] = "Recovery code verification";
+    ViewData["Title"] = "Recovery Code Verification";
 }
 
-<h1>@ViewData["Title"]</h1>
+<h1>Recovery code verification</h1>
 <hr />
 <p>
     You have requested to log in with a recovery code. This login will not be remembered until you provide

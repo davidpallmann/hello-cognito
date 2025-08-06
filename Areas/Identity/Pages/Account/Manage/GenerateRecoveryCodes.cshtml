@@ -1,12 +1,12 @@
-﻿@page
-@model GenerateRecoveryCodesModel
+@page
+@model Areas.Identity.Pages.Account.Manage.GenerateRecoveryCodesModel
 @{
-    ViewData["Title"] = "Generate two-factor authentication (2FA) recovery codes";
-    ViewData["ActivePage"] = ManageNavPages.TwoFactorAuthentication;
+    ViewBag.Title = "Generate two-factor authentication (2FA) recovery codes";
+    ViewBag.ActivePage = ManageNavPages.TwoFactorAuthentication;
 }
 
 <partial name="_StatusMessage" for="StatusMessage" />
-<h3>@ViewData["Title"]</h3>
+<h3>@ViewBag.Title</h3>
 <div class="alert alert-warning" role="alert">
     <p>
         <span class="glyphicon glyphicon-warning-sign"></span>

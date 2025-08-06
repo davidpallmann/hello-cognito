@@ -1,5 +1,9 @@
-﻿@page
-@model DownloadPersonalDataModel
+@page
+@using Microsoft.AspNetCore.Identity
+@using Microsoft.AspNetCore.Mvc.RazorPages
+@namespace YourProjectName.Areas.Identity.Pages.Account.Manage
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+@model PageModel
 @{
     ViewData["Title"] = "Download Your Data";
     ViewData["ActivePage"] = ManageNavPages.PersonalData;

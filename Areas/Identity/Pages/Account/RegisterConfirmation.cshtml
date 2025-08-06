@@ -1,11 +1,12 @@
-﻿@page
-@model RegisterConfirmationModel
+@page
+@model Microsoft.AspNetCore.Identity.UI.V4.Pages.Account.Internal.RegisterConfirmationModel
 @{
     ViewData["Title"] = "Register confirmation";
-}
 
-<h1>@ViewData["Title"]</h1>
-@{
+
+
+
+
     if (@Model.DisplayConfirmAccountLink)
     {
 <p>
@@ -20,4 +21,3 @@
 </p>
     }
 }
-

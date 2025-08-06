@@ -1,11 +1,11 @@
-﻿@page
+@page
 @model EmailModel
 @{
-    ViewData["Title"] = "Manage Email";
-    ViewData["ActivePage"] = ManageNavPages.Email;
+    ViewBag.Title = "Manage Email";
+    ViewBag.ActivePage = ManageNavPages.Email;
 }
 
-<h3>@ViewData["Title"]</h3>
+<h3>@ViewBag.Title</h3>
 <partial name="_StatusMessage" for="StatusMessage" />
 <div class="row">
     <div class="col-md-6">

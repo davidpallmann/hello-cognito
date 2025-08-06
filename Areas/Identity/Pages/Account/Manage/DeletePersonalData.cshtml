@@ -1,11 +1,12 @@
-﻿@page
-@model DeletePersonalDataModel
+@page
+@using Microsoft.AspNetCore.Identity
+@model WebApplication.Areas.Identity.Pages.Account.Manage.DeletePersonalDataModel
 @{
-    ViewData["Title"] = "Delete Personal Data";
-    ViewData["ActivePage"] = ManageNavPages.PersonalData;
+    ViewBag.Title = "Delete Personal Data";
+    ViewBag.ActivePage = ManageNavPages.PersonalData;
 }
 
-<h3>@ViewData["Title"]</h3>
+<h3>@ViewBag.Title</h3>
 
 <div class="alert alert-warning" role="alert">
     <p>

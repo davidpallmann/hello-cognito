@@ -1,5 +1,9 @@
-﻿@page
-@model PersonalDataModel
+@page
+@using Microsoft.AspNetCore.Identity
+@using Microsoft.AspNetCore.Mvc.TagHelpers
+@using YourProjectName.Areas.Identity.Pages.Account.Manage
+@model YourProjectName.Areas.Identity.Pages.Account.Manage.PersonalDataModel
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
 @{
     ViewData["Title"] = "Personal Data";
     ViewData["ActivePage"] = ManageNavPages.PersonalData;

@@ -1,10 +1,11 @@
-﻿@page
-@model LoginWith2faModel
+@page
+@model Microsoft.AspNetCore.Identity.UI.V4.Pages.Account.Internal.LoginWith2faModel
 @{
+    Layout = "_Layout";
     ViewData["Title"] = "Two-factor authentication";
 }
 
-<h2>@ViewData["Title"]</h2>
+<h2>Two-factor authentication</h2>
 <hr />
 <p>Your login is protected by an SMS 2FA code. Enter your code below.</p>
 <div class="row">
